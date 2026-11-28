@@ -5,7 +5,7 @@ Estudiante de 5.º año de **Ingeniería Civil Telemática** en la Universidad T
 Me gusta entender los temas a fondo y convertirlos en algo que se pueda ver y manipular. Por eso hago **simuladores interactivos** de los ramos de la carrera. Funcionan en el navegador, sin instalar nada, y cualquiera puede usarlos para estudiar o enseñar.
 
 - **Lo que más domino:** comunicaciones digitales y capa física, fibra óptica y optimización (programación lineal y entera).
-- **Lo que más me interesa hoy:** redes ópticas WDM y planificación y dimensionamiento de redes.
+- **Lo que más me interesa hoy:** redes ópticas WDM y planificación y dimensionamiento de redes. En menor medida, también me gusta el desarrollo full stack.
 
 [LinkedIn](https://www.linkedin.com/in/manuel-de-la-hoz-villanueva-291235276/)
 
@@ -112,4 +112,4 @@ En la práctica desarrollé el sitio web de la empresa con Next.js y Tailwind CS
 - **Web:** JavaScript, HTML y CSS (Canvas), Next.js, Node.js con Express.
 - **Programación:** C, C++ (Qt).
 - **Datos:** SQL (nivel básico), Excel avanzado y VBA.
-- **Sistemas y hardware:** Linux, Git, Verilog y FPGA (nivel de laboratorio).
+- **Sistemas:** Linux, Git, Docker y máquinas virtuales (uso básico).

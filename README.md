@@ -1,7 +1,6 @@
 # Manuel de la Hoz Villanueva
 
-Estudiante de 5.º año de **Ingeniería Civil Telemática** en la Universidad Técnica Federico Santa María (USM), con egreso previsto en 2027. Soy de Río Bueno (Región de Los Ríos) y estudio en Valparaíso.
-
+Estudiante de 5.º año de **Ingeniería Civil Telemática** en la Universidad Técnica Federico Santa María (USM), con egreso previsto en 2027.
 Me gusta entender los temas a fondo y convertirlos en algo que se pueda ver y manipular. Por eso hago **simuladores interactivos** de los ramos de la carrera. Funcionan en el navegador, sin instalar nada, y cualquiera puede usarlos para estudiar o enseñar.
 
 - **Lo que más domino:** comunicaciones digitales y capa física, fibra óptica y optimización (programación lineal y entera).
